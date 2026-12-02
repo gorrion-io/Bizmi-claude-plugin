@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bizmi": {
+      "type": "http",
+      "url": "https://www.bizmi.app/api/mcp"
+    }
+  }
+}

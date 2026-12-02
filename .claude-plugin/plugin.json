@@ -1,0 +1,11 @@
+{
+  "name": "bizmi",
+  "displayName": "Bizmi",
+  "version": "0.1.0",
+  "description": "Find Bizmi notes and turn meeting or project notes into summaries of decisions, open questions, and checklist tasks.",
+  "author": {
+    "name": "Bizmi",
+    "url": "https://bizmi.pl"
+  },
+  "homepage": "https://bizmi.pl"
+}
